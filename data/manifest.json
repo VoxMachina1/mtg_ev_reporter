@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-13",
+      "ev_report": "ev_report_2026_12_13.csv",
+      "data": "data_2026_12_13.csv",
+      "timestamp": "2026-12-13T16:51:43.972908+00:00",
+      "precons": "precons_2026_12_13.csv"
+    },
+    {
       "date": "2026-12-12",
       "ev_report": "ev_report_2026_12_12.csv",
       "data": "data_2026_12_12.csv",
@@ -41,13 +48,6 @@
       "data": "data_2026_12_07.csv",
       "timestamp": "2026-12-07T12:22:19.805105+00:00",
       "precons": "precons_2026_12_07.csv"
-    },
-    {
-      "date": "2026-12-06",
-      "ev_report": "ev_report_2026_12_06.csv",
-      "data": "data_2026_12_06.csv",
-      "timestamp": "2026-12-06T11:09:27.692734+00:00",
-      "precons": "precons_2026_12_06.csv"
     },
     {
       "date": "2026-12-01",
@@ -106,5 +106,5 @@
       "precons": "precons_2026_05_30.csv"
     }
   ],
-  "last_updated": "2026-12-12T17:31:30.570809+00:00"
+  "last_updated": "2026-12-13T16:51:43.972908+00:00"
 }
