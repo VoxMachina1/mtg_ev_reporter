@@ -58909,6 +58909,8 @@ PWCS,Planeswalker Championship Promos,The Wandering Rescuer,2026-3,d7846cc0-a8e2
 PWCS,Planeswalker Championship Promos,Twitching Doll,2026-4,0b80127f-a2e6-578f-ab3d-fd9604119c78,294b801a-cc0b-4a1d-b7c2-ed23a4c6ec93,rare,Foil,,black,,,True,Artifact Creature — Spider Toy,{1}{G},2.0,G
 PWCS,Planeswalker Championship Promos,Voice of Victory,2026-5,e4b64ae4-6069-57de-9859-10e7dd38f278,1dea4d0f-5145-4a56-ba42-e7755670421f,rare,Foil,,black,,,True,Creature — Human Bard,{1}{W},2.0,W
 PWCS,Planeswalker Championship Promos,Strategic Betrayal,2026-6,b0421684-94b6-5587-a745-872db70c5cb4,ffd36a41-fa51-4a80-87e6-aad7d0291ad9,rare,Foil,,black,,,True,Sorcery,{1}{B},2.0,B
+PWCS,Planeswalker Championship Promos,Seam Rip,2027-1,a8379f5d-8fb3-54a0-9bd1-ce3db972b60d,96b55899-599e-4ca3-be93-ebb2c0bbcdf5,rare,Foil,enchantment,black,playpromo,,True,Enchantment,{W},1.0,W
+PWCS,Planeswalker Championship Promos,Consult the Star Charts,2027-2,cd0408d1-0e5f-5f52-ae0f-ebf2a8437c82,7cebb97f-f1fa-4244-98e7-95f469e81b8b,rare,Foil,,black,playpromo,,True,Instant,{1}{U},2.0,U
 PWCS,Planeswalker Championship Promos,Realm-Scorcher Hellkite,2024-01,8a6e43ab-aa4a-58cd-a4ae-1f47dc5a3ee6,8d6b454b-8866-413a-b4bf-14de56ac01c4,mythic,Foil,,black,,,True,Creature — Dragon,{4}{R}{R},6.0,R
 PWCS,Planeswalker Championship Promos,"Ruby, Daring Tracker",2024-02,1151dc3a-b4d5-56db-8729-3b6fc1753548,5dd5b018-bb3e-4333-a9c7-dac134b99b8c,rare,Foil,legendary,black,,,True,Legendary Creature — Human Scout,{R}{G},2.0,"G, R"
 PWCS,Planeswalker Championship Promos,Glimpse the Core,2024-03,bbad5808-7e04-56f6-bb57-149143a8b2f6,f3c3bbb1-8feb-4859-a1f5-77a17328b2ba,rare,Foil,,black,,,True,Sorcery,{1}{G},2.0,G
@@ -64044,6 +64046,7 @@ PLST,The List,Doomed Dissenter,AKH-87,cd398d1e-3957-5239-8972-46fb5166666f,545e0
 PLST,The List,Angelic Chorus,BBD-87,21f7a07e-4a8e-58ce-8835-1dd2c3eadfad,06271dfc-e1af-4a98-a647-41873fc0046e,rare,Nonfoil,,black,,,True,Enchantment,{3}{W}{W},5.0,W
 PLST,The List,"Korlash, Heir to Blackblade",FUT-87,ab49eef8-89b3-575e-b772-f671bd16284b,79809fe9-b170-46bf-b67c-c06da4e196ea,rare,Nonfoil,,black,,,True,Legendary Creature — Zombie Warrior,{2}{B}{B},4.0,B
 PLST,The List,Silvergill Douser,LRW-87,835ba63f-d1b8-5392-8edc-cc9a990acd37,acd2e8e0-e765-407c-aef9-016372c1cf1e,common,Nonfoil,,black,,,True,Creature — Merfolk Wizard,{1}{U},2.0,U
+PLST,The List,Plaguemaw Beast,MBS-87,255516b0-7f3e-5481-b2f3-5e9959305ac2,19eb68b6-9fab-4984-b859-a9271ff4bbb1,uncommon,Nonfoil,,black,,,True,Creature — Phyrexian Beast,{3}{G}{G},5.0,G
 PLST,The List,Prava of the Steel Legion,ONC-87,c7755fef-be5b-55bd-8d7a-8fd70bf83480,d801439c-b63f-48be-b3d4-08daf2ca400e,uncommon,Nonfoil,legendary,black,,,True,Legendary Creature — Cat Soldier,{2}{W},3.0,W
 PLST,The List,Dragonlair Spider,PCA-87,c79796dc-190d-56ff-a08d-53f264577764,7ebddcdb-9bcb-4355-9bcf-232608fb678e,rare,Nonfoil,,black,,,True,Creature — Spider,{2}{R}{R}{G}{G},6.0,"G, R"
 PLST,The List,Primal Growth,PLS-87,15e7c2d4-4d1e-5226-9de7-fa4999e6c3bb,12aea94d-a4a2-4b6b-a78f-5b8c03410baf,common,Nonfoil,,black,,,True,Sorcery,{2}{G},3.0,G
@@ -66548,7 +66551,6 @@ PLST,The List,Springleaf Drum,LRW-261,09f52fa2-d8c4-5eb3-83d8-48d432234fb6,4b2ec
 PLST,The List,Cragcrown Pathway // Timbercrown Pathway,ZNR-261,49af4719-7c81-5d86-b81a-b31943ec67e5,cf1849c8-227d-4b94-b3b4-542e963c425a,rare,Nonfoil,,black,,,True,Land,,0.0,"G, R"
 PLST,The List,Cragcrown Pathway // Timbercrown Pathway,ZNR-261,e4b4b4db-82f1-5eca-8847-eb91850c3174,cf1849c8-227d-4b94-b3b4-542e963c425a,rare,Nonfoil,,black,,,True,Land,,0.0,"G, R"
 PLST,The List,Shard of Broken Glass,SOI-262,a3cdef18-38f7-51ac-9e91-e48831145119,fd0924fa-28c6-4c27-877e-4765b1f27a70,common,Nonfoil,,black,,,True,Artifact — Equipment,{1},1.0,
-PLST,The List,Plaguemaw Beast,TD2-62,255516b0-7f3e-5481-b2f3-5e9959305ac2,19eb68b6-9fab-4984-b859-a9271ff4bbb1,uncommon,Nonfoil,,black,,,True,Creature — Phyrexian Beast,{3}{G}{G},5.0,G
 PLST,The List,Hidden Herd,USG-262,0fabe155-1ead-5496-838d-ef79400ac814,8cf942da-936a-4266-9eb5-7d412695dfeb,rare,Nonfoil,,black,,,True,Enchantment,{G},1.0,G
 PLST,The List,Ancient Craving,P02-62,a5df1ecb-ebe1-51cb-adff-92fc719ba256,57710f0d-267d-4351-8662-156688df1f65,rare,Nonfoil,,black,,,True,Sorcery,{3}{B},4.0,B
 PLST,The List,Festercreep,CM2-63,e111bd11-3ea0-5861-83a5-04ff6fe380fa,831b58ae-2ada-4fe0-a397-bcdb232cfa86,common,Nonfoil,,black,,,True,Creature — Elemental,{1}{B},2.0,B
@@ -81146,6 +81148,8 @@ SLD,Secret Lair Drop,Colossal Dreadmaw,740,8fd76051-34cb-5fb7-a9b3-8c398338cee9,
 SLD,Secret Lair Drop,Colossal Dreadmaw,740★,7db7d1f7-8558-53cf-9e99-fa1abb098b13,f55a0e3e-6e0f-412f-8bc7-1a1211c30e1e,rare,Foil,,borderless,"poster, rainbowfoil, sldbonus, universesbeyond",True,True,Creature — Dinosaur,{4}{G}{G},6.0,G
 SLD,Secret Lair Drop,Chaos Warp,741,71ae9b6e-689a-5af9-a18a-1f51093aeadc,1917b8f0-f35c-44ec-8a59-e09b179a4328,rare,Nonfoil,inverted,borderless,"sldbonus, universesbeyond",,True,Instant,{2}{R},3.0,R
 SLD,Secret Lair Drop,Chaos Warp,741★,06239993-414b-5bad-9217-85933e4c75a2,8c3e700f-71ec-4cb7-a795-7b7265fda71b,rare,Foil,inverted,borderless,"rainbowfoil, sldbonus, universesbeyond",,True,Instant,{2}{R},3.0,R
+SLD,Secret Lair Drop,Voldaren Pariah // Abolisher of Bloodlines,743,7f2a95bd-c483-5408-9605-55413294a526,cf4a08b7-b6f8-4fa9-b760-c027dca2bcb1,rare,Nonfoil,,black,sldbonus,,True,Creature — Vampire Horror,{3}{B}{B},5.0,B
+SLD,Secret Lair Drop,Voldaren Pariah // Abolisher of Bloodlines,743,c7ed154e-5834-5da7-98e9-bd1692766900,cf4a08b7-b6f8-4fa9-b760-c027dca2bcb1,rare,Nonfoil,,black,sldbonus,,True,Creature — Eldrazi Vampire,,5.0,B
 SLD,Secret Lair Drop,Command Tower,744,42a48bb1-1f32-517f-91b1-a921621430be,347a7b0f-1239-4113-827c-aa67a6e0552e,rare,Foil,,black,"sldbonus, universesbeyond",True,True,Land,,0.0,
 SLD,Secret Lair Drop,Command Tower,744,42a48bb1-1f32-517f-91b1-a921621430be,347a7b0f-1239-4113-827c-aa67a6e0552e,rare,Nonfoil,,black,"sldbonus, universesbeyond",True,True,Land,,0.0,
 SLD,Secret Lair Drop,Ajani Goldmane // Ajani Goldmane,745,e8d1911d-3b62-5e34-8bbb-cf2802a1abf4,9cd6a16f-1eff-4624-8f7f-4d9e70a694bb,mythic,Foil,fullart,borderless,"poster, sldbonus",True,True,Legendary Planeswalker — Ajani,{2}{W}{W},4.0,W
@@ -84751,11 +84755,14 @@ SLD,Secret Lair Drop,"Darien, King of Kjeldor",7135,ffb11308-18e4-5449-afc7-e1d6
 SLD,Secret Lair Drop,Fiend Hunter,7137,709c1872-1f66-568f-bc59-f5a2a62b8a5d,5e15829e-4f18-4c41-8770-23624a1e838d,rare,Foil,,black,sldbonus,,True,Creature — Human Cleric,{1}{W}{W},3.0,W
 SLD,Secret Lair Drop,Glowrider,7138,dd652d6e-20aa-54a1-a459-dc160535b608,7a54ca10-0cb1-4057-9b79-7e5a5294d3c6,rare,Foil,,black,sldbonus,,True,Creature — Human Cleric,{2}{W},3.0,W
 SLD,Secret Lair Drop,Knight of the White Orchid,7139,0e840610-6dd3-5383-8fc4-992595c94c56,ec4b5e6c-87a4-4e1b-b54a-b36bc6031af1,rare,Foil,,black,sldbonus,,True,Creature — Human Knight,{W}{W},2.0,W
+SLD,Secret Lair Drop,Palace Jailer,7142,9528d2d0-91c3-58aa-8775-51700eba12cc,0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac,rare,Foil,,black,sldbonus,,True,Creature — Human Soldier,{2}{W}{W},4.0,W
 SLD,Secret Lair Drop,Scholar of New Horizons,7143,0b779e56-397f-59fc-b5c2-ced8df2b6bd8,12407f48-7c54-41ec-934e-0cd5648994ba,rare,Foil,,black,sldbonus,,True,Creature — Human Scout,{1}{W},2.0,W
 SLD,Secret Lair Drop,Seasoned Dungeoneer,7144,d2f38f2e-a918-515e-a320-f1e4b731549e,b2025340-4751-46bd-aeeb-abff2e2d5378,rare,Foil,,black,sldbonus,,True,Creature — Human Warrior,{3}{W},4.0,W
 SLD,Secret Lair Drop,Serra Ascendant,7145,e739b1c0-dff0-5603-9c81-085f6d402a85,fb519463-bff8-455b-840e-e1bc606b5391,rare,Foil,,black,sldbonus,,True,Creature — Human Monk,{W},1.0,W
+SLD,Secret Lair Drop,Soul Warden,7146,c04ee1bf-b5f3-5d08-a1e0-20ab88ae9bd4,d618f5d6-8133-4c3a-a558-04be1c3854b2,rare,Foil,,black,sldbonus,,True,Creature — Human Cleric,{W},1.0,W
 SLD,Secret Lair Drop,Soul's Attendant,7147,5f3ae1e9-9616-5b0a-8c90-8408a985a6e5,561aae2f-c86b-45bd-83c1-f7ce10bd3924,rare,Foil,,black,sldbonus,,True,Creature — Human Cleric,{W},1.0,W
 SLD,Secret Lair Drop,Stalwart Shield-Bearers,7148,e59e2c6f-aa48-58dd-8e31-e0a5e9c76d47,8832ab43-317f-46a8-b391-2c6c42d342cc,rare,Foil,,black,sldbonus,,True,Creature — Human Soldier,{1}{W},2.0,W
+SLD,Secret Lair Drop,Thalia's Lieutenant,7150,9c2eeb0e-71f4-5690-94eb-b4130bdddfea,4d3e80f8-db8a-40ee-ba12-37a386e74869,rare,Foil,,black,sldbonus,,True,Creature — Human Soldier,{1}{W},2.0,W
 SLD,Secret Lair Drop,"Calix, Guided by Fate",7151,7515471c-a1de-51da-8361-5d42d5be7ec8,89c84eca-f9e5-4b20-bee0-70baac2638d2,mythic,Foil,,black,sldbonus,,True,Legendary Enchantment Creature — Human Druid,{1}{G}{W},3.0,"G, W"
 SLD,Secret Lair Drop,General's Enforcer,7152,a8ccecb2-4507-5490-9496-cf680fa36b3a,3fa2050a-711f-4c6e-8b01-5353bd2a4234,rare,Foil,,black,sldbonus,,True,Creature — Human Soldier,{W}{B},2.0,"B, W"
 SLD,Secret Lair Drop,Knight of the Reliquary,7154,72d9ef75-4d9e-50a6-a951-f956b7b73332,d7fe9333-bcb4-4897-a537-3fa237ebc06c,rare,Foil,,black,sldbonus,,True,Creature — Human Knight,{1}{G}{W},3.0,"G, W"
@@ -84803,8 +84810,14 @@ SLD,Secret Lair Drop,Command Tower,7191,62ae9088-8d83-5a81-b308-eb78d356592d,8cf
 SLD,Secret Lair Drop,Idolized,7192,fd3408ed-36eb-5cb8-9aa0-774f1bf91230,be21dd2e-64a9-440e-ac53-1827c39aee6d,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
 SLD,Secret Lair Drop,Idolized,7193,3763a8c2-05ac-5b95-be12-7d6493fbb400,012c7eda-59d5-4ba7-9e03-09e6af4fb7cf,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
 SLD,Secret Lair Drop,Idolized,7194,61112e0d-ba7f-5679-9668-19edb6f309c0,2be2b832-95fc-407e-8c11-4b4a3a170188,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
-SLD,Secret Lair Drop,Idolized,7197,b1b0270f-ffc1-532b-b98a-78532ee38b96,1c2f9c66-2332-4543-aaf3-087b0f3059b7,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,,Enchantment — Aura,{1}{W},2.0,W
+SLD,Secret Lair Drop,Idolized,7195,43090101-3a61-5300-90b5-8671dd9e8dd3,36151d9e-7145-4cfd-bebc-9590866a6aad,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
+SLD,Secret Lair Drop,Idolized,7196,d9ead102-2941-5da5-9e30-42e7539a04e8,b43c909d-fb92-43c9-8978-afd64e75314f,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
+SLD,Secret Lair Drop,Idolized,7197,b1b0270f-ffc1-532b-b98a-78532ee38b96,1c2f9c66-2332-4543-aaf3-087b0f3059b7,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
+SLD,Secret Lair Drop,Idolized,7198,ddc89a24-ebee-5703-81fa-90ae9ae7876e,b58d5a99-1fab-430d-b80a-62bf691d2e37,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
+SLD,Secret Lair Drop,Idolized,7199,93e5a178-b065-5130-90e3-4b9e61022b3f,e67c835a-a232-44ff-8d51-621d52d1210f,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Enchantment — Aura,{1}{W},2.0,W
+SLD,Secret Lair Drop,Solemn Simulacrum,7200,95d42451-aea5-59b0-abed-1bd2d91771e6,38bb6be0-07ab-4aa8-8401-626dcfa580a6,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Artifact Creature — Golem,{4},4.0,
 SLD,Secret Lair Drop,Path of the Pyromancer,7207,197d3fec-b85f-5acd-b339-4cea1b9365e7,e564a5b3-92f3-4ca4-b9c3-4adf7264f752,rare,Foil,,borderless,"poster, sldbonus",True,True,Sorcery,{4}{R},5.0,R
+SLD,Secret Lair Drop,Path of the Pyromancer,7207,197d3fec-b85f-5acd-b339-4cea1b9365e7,e564a5b3-92f3-4ca4-b9c3-4adf7264f752,rare,Nonfoil,,borderless,"poster, sldbonus",True,True,Sorcery,{4}{R},5.0,R
 SLD,Secret Lair Drop,Persist,7210,13235f2e-b566-52be-9cdc-2afa5ac258e0,51b93788-58fb-464b-b6f3-a08d99a7b7d3,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Sorcery,{1}{B},2.0,B
 SLD,Secret Lair Drop,"Hazezon, Shaper of Sand",7211,7c251fa0-76b8-5070-922b-971ebcde02f8,410f50dd-9857-4078-8bf6-38a191a99949,rare,Foil,"inverted, legendary",borderless,"sldbonus, universesbeyond",,True,Legendary Creature — Human Warrior,{R}{G}{W},3.0,"G, R, W"
 SLD,Secret Lair Drop,Ornithopter,7212,a3bda9fd-650d-5db7-b429-f77bb608e388,0196e010-71e1-4066-bec8-194830961916,rare,Foil,inverted,borderless,"sldbonus, universesbeyond",,True,Artifact Creature — Thopter,{0},0.0,
@@ -97064,8 +97077,8 @@ FRA,Reality Fracture,Carnivorous Cultivator // Enroot,100,3e0f8e28-6769-510d-91f
 FRA,Reality Fracture,Carnivorous Cultivator // Enroot,100,3e0f8e28-6769-510d-91fa-fa3ad20633a3,79dd5c54-5ea5-47b5-8f9b-50ed57a5ea45,rare,Nonfoil,,black,,,,Sorcery,{G},2.0,G
 FRA,Reality Fracture,Compel Brutality,101,02f04833-7f03-507c-8b12-187ade8f6d50,bd32d736-7a58-46b9-90b4-2cac3c3e80a1,common,Foil,,black,,,,Instant,{1}{G},2.0,G
 FRA,Reality Fracture,Compel Brutality,101,02f04833-7f03-507c-8b12-187ade8f6d50,bd32d736-7a58-46b9-90b4-2cac3c3e80a1,common,Nonfoil,,black,,,,Instant,{1}{G},2.0,G
-FRA,Reality Fracture,Compel Brutality,101b,55519556-12c4-5591-a173-66bbb180bad5,e8f47203-40a9-4a2c-8440-c0354f894c61,common,Foil,,black,,,,Instant,{1}{G},2.0,G
-FRA,Reality Fracture,Compel Brutality,101b,55519556-12c4-5591-a173-66bbb180bad5,e8f47203-40a9-4a2c-8440-c0354f894c61,common,Nonfoil,,black,,,,Instant,{1}{G},2.0,G
+FRA,Reality Fracture,Compel Brutality,101†,55519556-12c4-5591-a173-66bbb180bad5,e8f47203-40a9-4a2c-8440-c0354f894c61,common,Foil,,black,,,,Instant,{1}{G},2.0,G
+FRA,Reality Fracture,Compel Brutality,101†,55519556-12c4-5591-a173-66bbb180bad5,e8f47203-40a9-4a2c-8440-c0354f894c61,common,Nonfoil,,black,,,,Instant,{1}{G},2.0,G
 FRA,Reality Fracture,Flourishing Grapple,102,dc1afc16-186b-5ff5-b5e5-98c720632722,f71958e9-6d6d-4393-8b49-567103b50877,uncommon,Foil,,black,,,,Instant,{G},1.0,G
 FRA,Reality Fracture,Flourishing Grapple,102,dc1afc16-186b-5ff5-b5e5-98c720632722,f71958e9-6d6d-4393-8b49-567103b50877,uncommon,Nonfoil,,black,,,,Instant,{G},1.0,G
 FRA,Reality Fracture,Gardenize,103,b20e2ecc-6316-5538-9d30-83349d7c544b,930b89c3-4433-48de-829f-20fc3dbfced9,rare,Foil,enchantment,black,,,,Enchantment,{1}{G}{G},3.0,G
